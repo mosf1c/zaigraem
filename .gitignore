@@ -1,0 +1,9 @@
+.env*
+node_modules/
+*.zip
+*.log
+data/
+uploads/
+runtime/
+feedback.json
+local.json
